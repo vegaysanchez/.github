@@ -11,9 +11,10 @@ Consultoría especializada en **Tasaciones y Valuaciones Normativas (RNT / SBS)*
 | **VS-Gravity** | Orquestador agéntico local-first, `/v1` Gateway, Auditor PDF/DOCX y Model Foundry | https://vegaysanchez.github.io/suite/vs-gravity/ |
 | **VS-NetGuard** | Defensa perimetral Windows Zero-Kernel (`WFP 0xFFFF`), Sentinel INT8 y analista SOC con redacción OPSEC | https://vegaysanchez.github.io/suite/vs-netguard/ |
 | **VS-InfraGuard** | Protección interna de sede central y brigadas de campo | https://vegaysanchez.github.io/suite/vs-infraguard/ |
+| **VS-NPU** | Aceleración local en hardware AMD Ryzen AI NPU Phoenix con bloqueo biométrico por defecto | Repositorio privado |
 
 ## Principios de Ingeniería y Seguridad
 
-- **Local-First & Zero-Cloud NDA:** procesamiento documental y analítica en hardware propio sin exponer información confidencial de clientes a servicios externos.
-- **Zero-Kernel en Windows:** controles de red y postura implementados sobre APIs oficiales Win32, COM (`HNetCfg.FwPolicy2`) y `fwpuclnt.dll` (WFP dinámico).
+- **Local-First, Zero-Cloud NDA & LPDP (`D.S. N.° 016-2024-JUS`):** procesamiento documental y analítica en hardware propio bajo estricto cumplimiento de la Ley N.° 29733 sin exponer información confidencial de clientes a servicios externos.
+- **Zero-Kernel en Windows (`vs_sec_common`):** controles de red y postura implementados sobre núcleo común verificable y APIs oficiales Win32, COM (`HNetCfg.FwPolicy2`) y `fwpuclnt.dll` (WFP dinámico).
 - **Rigor Normativo y Verificación Determinista:** cumplimiento estricto del Reglamento Nacional de Tasaciones (RNT), metodología Ross-Heidecke y suites automatizadas locales.
