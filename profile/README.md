@@ -8,10 +8,10 @@ Consultoría especializada en **Tasaciones y Valuaciones Normativas (RNT / SBS)*
 | :--- | :--- | :--- |
 | **Portal Corporativo & SGAF-V&S (`v5.15.0`)** | Servicios de consultoría, valuaciones, inventarios, conciliación NIC 16/NIC 2, PLE 5.2 y contacto institucional | https://vegaysanchez.github.io/ |
 | **Suite Tecnológica V&S** | Escaparate técnico de nuestras plataformas de IA y ciberseguridad | https://vegaysanchez.github.io/suite/ |
-| **VS-Gravity (`v2.30.0`)** | Orquestador agéntico local-first, Colmena Soberana v4.0 (`19` skills, Auto-Skill Router, Swarm en worktrees), `/v1` Gateway, Auditor PDF/DOCX y Model Foundry (`Gravity-Custom-4B-v9-IQ4_XS`) | https://vegaysanchez.github.io/suite/vs-gravity/ |
+| **VS-Gravity (`v2.30.0`)** | Orquestador agéntico local-first, Colmena Soberana v4.0 + Autonomía Universal V3 (`19` skills, Auto-Skill Router, Swarm en worktrees, `ask_user`, `/learn`, `VS-Gravity Studio` nativo Rust `tao`+`wry`), `/v1` Gateway, Auditor PDF/DOCX y Model Foundry (`Gravity-Custom-4B-v10-IQ4_XS`) | https://vegaysanchez.github.io/suite/vs-gravity/ |
 | **VS-NetGuard (`v3.8.1`)** | Defensa perimetral Windows Zero-Kernel (`WFP 0xFFFF`), `vs_sec_common`, Sentinel INT8 y analista SOC con redacción OPSEC | https://vegaysanchez.github.io/suite/vs-netguard/ |
-| **VS-InfraGuard (`v1.9.2`)** | Protección interna de sede central, Watchdog CA pinning y consola SOC nativa Rust + React | https://vegaysanchez.github.io/suite/vs-infraguard/ |
-| **VS-NPU (`v2.6.2`)** | Aceleración local en hardware AMD Ryzen AI NPU Phoenix (`23` modelos locales / `15` XDNA1) con bloqueo biométrico LPDP `403` por defecto | Repositorio privado |
+| **VS-InfraGuard (`v1.9.2`)** | Protección interna de sede central, Watchdog CA pinning, `vs_sec_common` y consola SOC nativa Rust + React (`200` pytest + `5` Rust) | https://vegaysanchez.github.io/suite/vs-infraguard/ |
+| **VS-NPU (`v2.6.2`)** | Aceleración local en hardware AMD Ryzen AI NPU Phoenix (`26` modelos locales / `18` XDNA1 incl. `vs_cognitive_hub_int8`) con bloqueo biométrico LPDP `403` por defecto | Repositorio privado |
 
 ## Principios de Ingeniería y Seguridad
 
